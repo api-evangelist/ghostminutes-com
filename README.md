@@ -64,24 +64,90 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GhostMinutes is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+GhostMinutes provides AI-powered transcription services for meetings, audio, and video recordings. Built by RocketTech, it supports over 95 languages, delivering speaker‑labeled, timestamped transcripts with concise AI‑generated summaries. The platform offers a free 30‑minute trial and subscription plans starting at $1 per month, targeting businesses and individuals seeking accurate, multilingual meeting notes.
 
-**Areas:** Company
+**Areas:** Company · AI · Transcription · Meetings · Audio
 
 ## GhostMinutes on APIs.io
 
 Everything profiled for GhostMinutes is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ghostminutes-com/](https://apis.io/providers/ghostminutes-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [GhostMinutes API](https://apis.io/apis/ghostminutes-com/ghostminutes-api/) — GhostMinutes provides AI-powered transcription services via a REST API. Documentation is available on the website.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [GhostMinutes Domain Security](https://apis.io/security/ghostminutes-com/ghostminutes-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [GhostMinutes Plans Pricing](https://apis.io/plans/ghostminutes-com/ghostminutes-com-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://ghostminutes.com)
-- [Documentation](https://ghostminutes.com)
+- [Pricing](https://www.ghostminutes.com/pricing)
+- [Terms of service](https://www.ghostminutes.com/terms)
+- [Privacy policy](https://www.ghostminutes.com/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/ghostminutes-com/](https://apis.io/providers/ghostminutes-com/).
+**Kin Score 17.1** — emerging · rubric 0.30.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ghostminutes-com/](https://apis.io/providers/ghostminutes-com/).
 
 ## How this profile is made
 
